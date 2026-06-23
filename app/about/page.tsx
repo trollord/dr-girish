@@ -137,14 +137,15 @@ export default function AboutPage() {
                   results that feel as natural as they look.
                 </p>
                 <p>
-                  Trained at some of India's most prestigious institutions — including Grant Medical
-                  College, KEM Hospital, and LTMMC — Dr. Girish brings together a rigorous academic
+                  Trained at Nair Hospital, one of India's most prestigious institutions, Dr. Girish
+                  brings together a rigorous academic
                   foundation and refined surgical artistry. He has performed thousands of successful
                   procedures ranging from rhinoplasty and facelifts to advanced body contouring and
                   hair restoration.
                 </p>
                 <p>
-                  An active member of the Indian Association of Plastic Surgeons (IAPS), he
+                  An active member of the Indian Association of Aesthetic Plastic Surgeons (IAAPS)
+                  and the Breast Reconstructive and Aesthetic Surgeons Association (BRASA), he
                   regularly participates in national and international conferences to stay at the
                   forefront of evolving techniques in plastic and aesthetic surgery.
                 </p>

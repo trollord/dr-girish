@@ -11,8 +11,8 @@ export const metadata: Metadata = {
 const procedures = [
   {
     id: "fue-transplant",
-    image: "https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=800&q=80",
-    imageAlt: "FUE hair transplant surgery procedure",
+    image: "/images/fue-hair-transplant.webp",
+    imageAlt: "FUE hair transplant — close-up of healthy hair density at the crown",
     name: "FUE Hair Transplant",
     tagline: "Permanent, natural-looking hair restoration",
     description: "Follicular Unit Extraction (FUE) is the gold standard in hair transplantation. Individual hair follicles are harvested from the donor area (typically the back of the scalp) using a precision micro-punch and transplanted to thinning or bald areas. Dr. Girish meticulously designs the hairline to suit your facial structure, ensuring undetectable, natural results that grow permanently.",

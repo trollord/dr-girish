@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { MapPin, Phone, Mail, Clock } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, Instagram } from "lucide-react";
 import ContactForm from "./ContactForm";
 
 export const metadata: Metadata = {
@@ -11,7 +11,7 @@ const contactDetails = [
   {
     icon: MapPin,
     label: "Clinic Address",
-    lines: [{ text: "Dr. Girish Mirajkar | Plastic Surgeon" }, { text: "G4 Akansha C.H.S, Navpada, Thane, Maharashtra" }],
+    lines: [{ text: "Dr. Girish Mirajkar | Plastic Surgeon" }, { text: "G4 Akansha C.H.S, Naupada, Thane, Maharashtra" }],
   },
   {
     icon: Phone,
@@ -22,6 +22,11 @@ const contactDetails = [
     icon: Mail,
     label: "Email",
     lines: [{ text: "girishmirajkar@gmail.com", href: "mailto:girishmirajkar@gmail.com" }],
+  },
+  {
+    icon: Instagram,
+    label: "Instagram",
+    lines: [{ text: "@drgirishmirajkar", href: "https://share.google/9HjKgrztNKwQvMsUR" }],
   },
   {
     icon: Clock,
